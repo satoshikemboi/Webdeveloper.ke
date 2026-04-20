@@ -36,11 +36,11 @@ export default function Hero() {
       className="relative min-h-screen grid grid-cols-1 lg:grid-cols-2 items-center gap-16 px-8 md:px-12 pt-32 pb-16 overflow-hidden"
     >
       {/* Background grid */}
-      <div className="absolute inset-0 bg-grid opacity-30 [mask-image:radial-gradient(ellipse_80%_70%_at_50%_50%,black,transparent)]" />
+      <div className="absolute inset-0 bg-grid opacity-30 mask-[radial-gradient(ellipse_80%_70%_at_50%_50%,black,transparent)]" />
 
       {/* Glow blobs */}
-      <div className="absolute top-1/4 left-1/3 w-[600px] h-[600px] rounded-full bg-accent/5 blur-[120px] animate-glow-pulse pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-[400px] h-[400px] rounded-full bg-accent/3 blur-[100px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/3 w-150 h-150 rounded-full bg-accent/5 blur-[120px] animate-glow-pulse pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-100 h-100 rounded-full bg-accent/3 blur-[100px] pointer-events-none" />
 
       {/* ── LEFT ── */}
       <div className="relative z-10">
@@ -186,7 +186,7 @@ export default function Hero() {
       >
         <span>Scroll</span>
         <div className="relative w-px h-10 overflow-hidden bg-border">
-          <div className="absolute w-px h-full bg-accent top-[-100%] animate-scroll-line" />
+          <div className="absolute w-px h-full bg-accent top-full animate-scroll-line" />
         </div>
       </div>
     </section>

@@ -75,7 +75,7 @@ export default function Work() {
             data-hover
           >
             {/* Hover background */}
-            <div className="absolute inset-0 bg-accent/[0.04] opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-sm pointer-events-none" />
+            <div className="absolute inset-0 bg-accent/4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-sm pointer-events-none" />
 
             {/* Left color indicator */}
             <div
@@ -84,7 +84,7 @@ export default function Work() {
             />
 
             {/* Index */}
-            <span className="font-mono text-[0.6rem] text-muted tracking-widest min-w-[2rem] shrink-0 group-hover:text-accent transition-colors">
+            <span className="font-mono text-[0.6rem] text-muted tracking-widest min-w-8 shrink-0 group-hover:text-accent transition-colors">
               {p.index}
             </span>
 

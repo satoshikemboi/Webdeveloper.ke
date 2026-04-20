@@ -21,7 +21,7 @@ export default function About() {
       {/* ── Image / Avatar ── */}
       <div className="reveal relative max-w-xs mx-auto lg:mx-0">
         {/* Frame */}
-        <div className="relative aspect-[3/4] bg-surface border border-border rounded-sm overflow-hidden">
+        <div className="relative aspect-3/4 bg-surface border border-border rounded-sm overflow-hidden">
           {/* Initials placeholder */}
           <img
             src="/wdk11.png"

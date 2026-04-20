@@ -21,12 +21,12 @@ export default function Contact() {
       className="border-t border-border px-8 md:px-12 py-36 relative overflow-hidden text-center"
     >
       {/* Glows */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] rounded-full bg-accent/[0.04] blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-0 left-1/4 w-64 h-64 rounded-full bg-accent/[0.06] blur-[80px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-175 h-100 rounded-full bg-accent/4 blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-0 left-1/4 w-64 h-64 rounded-full bg-accent/6 blur-[80px] pointer-events-none" />
 
       {/* Rotating ring decoration */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] border border-accent/5 rounded-full animate-spin-slow pointer-events-none hidden lg:block" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] border border-accent/[0.03] rounded-full animate-[spin_35s_linear_reverse_infinite] pointer-events-none hidden lg:block" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-125 h-125 border border-accent/5 rounded-full animate-spin-slow pointer-events-none hidden lg:block" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-175 h-175 border border-accent/3 rounded-full animate-[spin_35s_linear_reverse_infinite] pointer-events-none hidden lg:block" />
 
       {/* Content */}
       <div className="relative z-10 max-w-2xl mx-auto">

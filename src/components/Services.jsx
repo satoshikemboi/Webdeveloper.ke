@@ -74,7 +74,7 @@ export default function Services() {
             className="reveal relative bg-bg p-8 group overflow-hidden hover:bg-surface transition-colors duration-300"
           >
             {/* Hover glow */}
-            <div className="absolute inset-0 bg-accent/[0.03] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+            <div className="absolute inset-0 bg-accent/3 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
 
             {/* Top row */}
             <div className="flex items-start justify-between mb-6">
